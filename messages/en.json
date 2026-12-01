@@ -13,7 +13,7 @@
   },
   "hero": {
     "greeting": "Hi, I'm Iana",
-    "roleBefore": "Full-stack",
+    "roleBefore": "Full\u2011stack ",
     "roleHighlight": "Developer",
     "roleAfter": "",
     "tagline": "I design and build websites and web applications — from the first idea to deployment.",
