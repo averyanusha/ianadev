@@ -20,3 +20,13 @@
   padding: 1rem 2rem;
   cursor: pointer;
 }
+
+@media (max-width: 35rem) {
+  .skillsList {
+    margin: 1rem;
+    gap: 1rem;
+  }
+  .skillsBtn {
+    padding: 1rem;
+  }
+}

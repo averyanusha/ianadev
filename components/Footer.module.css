@@ -39,3 +39,12 @@
 .footerBottom {
   margin: 2rem;
 }
+
+@media (max-width: 35rem) {
+  .footerBody {
+    flex-direction: column;
+  }
+  .footerIcon {
+    width: auto;
+  }
+}

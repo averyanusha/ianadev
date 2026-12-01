@@ -23,3 +23,10 @@
   border-radius: 20px;
   padding: 1rem;
 }
+
+@media (max-width: 35rem) {
+  .form {
+    max-width: 100%;
+    gap: 1rem;
+  }
+}

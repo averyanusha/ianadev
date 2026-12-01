@@ -18,5 +18,19 @@
   filter: drop-shadow(7px 0 0 #7B68C4)
     drop-shadow(-7px 0 0 #7B68C4)
     drop-shadow(0 7px 0 #7B68C4)
-    drop-shadow(0 -7px 0 #7B68C4);;
+    drop-shadow(0 -7px 0 #7B68C4);
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+}
+
+@media (max-width: 35rem) {
+  .aboutSection {
+    flex-direction: column-reverse;
+  }
+  .aboutImage {
+    align-self: center;
+    width: auto;
+    margin: 2rem;
+  }
 }

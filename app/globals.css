@@ -107,7 +107,7 @@ a {
   }
   .section-subtitle {
     font-size: 0.7rem;
-    margin: 0;
+    margin: 0 0 1rem 0;
     text-align: center;
   }
 }
@@ -115,5 +115,8 @@ a {
 @media (max-width: 35rem) {
   .ctaButton {
     padding: 0.5rem;
+  }
+  .section {
+    text-align: center;
   }
 }
