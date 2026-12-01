@@ -46,8 +46,7 @@ export default function ContactForm(){
           required: "Email is required",
           pattern: { value: /^\S+@\S+\.\S+$/, message: "Invalid email" },
         })}/>
-        <input type="email" className={styles.formInput} placeholder={t('form.company')} {...register("company")}/>
-        {errors.email && <p>{errors.email.message}</p>}
+        <input type="text" className={styles.formInput} placeholder={t('form.company')} {...register("company")}/>
         <textarea className={styles.formTextarea} id="message" placeholder={t('form.message')} {...register("message", {
           required: "Message is required",
           minLength: {value: 10, message: "Minimum length 10"}

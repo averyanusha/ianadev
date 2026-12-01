@@ -6,44 +6,37 @@ import { useTranslations } from 'next-intl';
 import LanguageSwitch from './LanguageSwitch';
 
 export default function Footer() {
-  const t = useTranslations('footer')
+  const t = useTranslations('footer');
+  const columns = [
+    {
+      id: 1,
+      sector: "columns.about"
+    },
+    {
+      id: 2,
+      sector: "columns.services"
+    }
+  ]
   return (
-    <section className={styles.footer}>
+    <section className={`container ${styles.footer}`}>
       <div className={styles.footerBody}>
         <div className={styles.footerLogo}>
           <Image src="/ianadev-logo-on-purple-alt.png" alt="ianadev" width={250} height={50}/>
         </div>
-        <div className={styles.footerColumn}>
-          <h5 className={styles.footerSubtitle}>About</h5>
-          <ul className={styles.footerList}>
-            <li className={styles.footerLink}>
-              <a href="/portfolio" className="">Portfolio projects</a>
-            </li>
-            <li className={styles.footerLink}>
-              <a href="/portfolio" className="">About me</a>
-            </li>
-            <li className={styles.footerLink}>
-              <a href="/portfolio" className="">Confidentiality</a>
-            </li>
-          </ul>
-        </div>
-        <div className={styles.footerColumn}>
-          <h5 className={styles.footerSubtitle}>Services</h5>
-          <ul className={styles.footerList}>
-            <li className={styles.footerLink}>
-              <a href="" className="">Business websites</a>
-            </li>
-            <li className={styles.footerLink}>
-              <a href="" className="">Web applications</a>
-            </li>
-            <li className={styles.footerLink}>
-              <a href="" className="">AI integration</a>
-            </li>
-            <li className={styles.footerLink}>
-              <a href="" className="">Maintenance and takeovers</a>
-            </li>
-          </ul>
-        </div>
+        {columns.map((column) => {
+          return(
+            <div className={styles.footerColumn}>
+              <h5 className={styles.footerSubtitle}>{t(`${column.sector}.title`)}</h5>
+              <ul className={styles.footerList}>
+                {(t.raw(`${column.sector}.links`) as { label: string; href: string }[]).map((link) => (
+                  <li key={link.href} className={styles.footerLink}> 
+                    <a href={link.href}>{link.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        })}
         <div className={styles.footerColumn}>
           <h5 className={styles.footerSubtitle}>Contact</h5>
           <ul className={styles.footerList}>

@@ -37,6 +37,7 @@ export default function Services() {
               <Icon/>
               <h3 className={style.serviceTitle}>{t(`${item.sector}.title`)}</h3>
               <p className={style.serviceText}>{t(`${item.sector}.description`)}</p>
+              <p className={style.serviceText}>{t(`${item.sector}.price`)}</p>
             </div>
           )
         })}

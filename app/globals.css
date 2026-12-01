@@ -95,3 +95,25 @@ a {
 .error-visible {
   display: inline;
 }
+
+@media (max-width: 786px) {
+  .container{ 
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  .section-title {
+    font-size: 1.5rem;
+  }
+  .section-subtitle {
+    font-size: 0.7rem;
+    margin: 0;
+    text-align: center;
+  }
+}
+
+@media (max-width: 35rem) {
+  .ctaButton {
+    padding: 0.5rem;
+  }
+}

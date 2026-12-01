@@ -26,7 +26,7 @@ export default function Hero() {
       <p className="section-subtitle">
         {t('tagline')}
       </p>
-      <p>{t('availability')}</p>
+      <p className="section-subtitle">{t('availability')}</p>
       <div className="">
         <a href="#portfolio" className="ctaButton">
           {t('ctaWork')}

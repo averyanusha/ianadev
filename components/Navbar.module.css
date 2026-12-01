@@ -1,20 +1,21 @@
 .nav {
   margin-bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 .navbar {
   display: flex;
-  gap: 30;
-  align-items:last baseline;
-}
-
-.navLogo {
-  flex: 2 1 0%;
+  gap: 2rem;
+  align-items: center;
 }
 
 .logo {
   height: 1.5rem;
   width: auto;
+  display: block;
 }
 
 .navlink {
@@ -25,4 +26,54 @@
   text-decoration: underline;
 }
 
+.mobileNavToggle {
+  display: none;
+}
 
+.burgerMenu {
+  display: flex;
+  flex-direction: column;
+}
+
+.screenReaders {
+  position: absolute; 
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px; 
+  overflow: hidden;
+  white-space: nowrap;
+  border: 0;
+}
+
+
+@media (max-width: 786px) {
+  .nav {
+    align-items: baseline;
+  }
+  .navbar {
+    padding: 2rem 0;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items:flex-end;
+    text-align: center;
+    gap: 1rem;
+    border-top: 1px black solid;
+    border-bottom: 1px black solid;
+
+  }
+  .mobileNavToggle {
+    border: 0;
+    display: block;
+    position: absolute;
+    z-index:1000;
+    right: 1em;
+    top: 1.3em;
+    width: 2em;    
+    aspect-ratio: 1/1;
+  }
+  .navHide {
+    display: none;
+  }
+
+}

@@ -1,8 +1,8 @@
 "use server"
 import { ContactSchema, type ContactForm} from "@/lib/contactSchema";
 import { resend } from "@/lib/resend";
-import { EmailTemplate } from "@/components/EmailTemplate";
 import { headers } from "next/headers";
+import { escapeHtml } from "../escapeHtml";
 import { rateLimit } from "@/lib/rateLimit";
 
 export async function submitContactForm(form: ContactForm) {
@@ -10,6 +10,15 @@ export async function submitContactForm(form: ContactForm) {
   if (!result.success) {
     return {ok: false, code: 'INVALID_INPUT'}
   }
+
+  const { fullName, email, company, message } = result.data;
+  const html = `<h2>New message from your portfolio</h2>
+  <p><strong>Name:</strong> ${escapeHtml(fullName)}</p>
+  <p><strong>Email:</strong> ${escapeHtml(email)}</p>
+  ${company ? `<p><strong>Company:</strong> ${escapeHtml(company)}</p>` : ''}
+  <p><strong>Message:</strong></p>
+  <p style="white-space: pre-wrap;">${escapeHtml(message)}</p>
+`;
 
   try {
     const headerList = await headers();
@@ -24,7 +33,7 @@ export async function submitContactForm(form: ContactForm) {
       from: "Portfolio contact form <noreply@ianadev.com>",
       to: ['averyanusha@gmail.com'],
       subject: `You got a new form submission`,
-      text: `From: ${result.data.fullName} (${result.data.email})\n\n${result.data.message}`,
+      html: html,
     });
     if (error) {
       console.error(error);

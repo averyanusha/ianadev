@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import styles from './Portfolio.module.css';
 import Link from 'next/link';
-import { EmblaOptionsType, EmblaCarouselType } from 'embla-carousel';
+import { EmblaOptionsType } from 'embla-carousel';
 import useEmblaCarousel from 'embla-carousel-react';
 import { WheelGesturesPlugin } from 'embla-carousel-wheel-gestures'
 import ClassNames from 'embla-carousel-class-names';

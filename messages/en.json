@@ -108,6 +108,59 @@
     }
   },
   "footer": {
+    "columns": {
+      "about": {
+        "title": "About me",
+        "links": [
+          { "label": "Portfolio projects", "href": "/#portfolio" },
+          { "label": "About me", "href": "/#about" },
+          { "label": "Legal notice", "href": "/legal" },
+          { "label": "Privacy policy", "href": "/privacy" }
+        ]
+      },
+      "services": {
+        "title": "Services",
+        "links": [
+          {"label": "Business websites"},
+          {"label": "Web applications"},
+          {"label": "AI integration"},
+          {"label": "Maintenance & takeovers"}
+        ]
+      }
+    },
     "rights": "© 2026 Iana Averianova. All rights reserved."
+  },
+  "legal": {
+    "title": "Legal notice",
+    "section": {
+      "editor": {
+        "title": "Site publisher",
+        "name": "Iana Averianova — Sole proprietor (EI)",
+        "tradeName": "Trade name: Iana Dev",
+        "siret": "SIRET: 94326142000013",
+        "address": "Address: 46 RUE DE FUNAS, 38300 BOURGOIN JALLIEU",
+        "email": "Email: contact@ianadev.com",
+        "vat": "VAT not applicable, art. 293 B of the French General Tax Code"
+      },
+      "publisher": {
+        "title": "Publication director",
+        "name": "Iana Averianova"
+      },
+      "hosting": {
+        "title": "Hosting",
+        "name": "Netlify, Inc.",
+        "address": "101 2nd St, Suite 575, San Francisco, CA 94105",
+        "website": "netlify.com"
+      },
+      "ip": {
+        "title": "Intellectual property",
+        "text": "All content on this site (text, images, logo, code) belongs to Iana Averianova unless stated otherwise. Any reproduction without prior permission is prohibited."
+      },
+      "data": {
+        "title": "Personal data",
+        "text": "Information sent through the contact form is used only to reply to your request.",
+        "link": "Privacy policy"
+      }
+    }
   }
 }

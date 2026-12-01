@@ -108,6 +108,59 @@
     }
   },
   "footer": {
+    "columns": {
+      "about": {
+        "title": "À propos",
+        "links": [
+          { "label": "Projets", "href": "/#portfolio" },
+          { "label": "À propos de moi", "href": "/#about" },
+          { "label": "Mentions légales", "href": "/legal" },
+          { "label": "Politique de confidentialité", "href": "/privacy" }
+        ]
+      },
+      "services": {
+        "title": "Services",
+        "links": [
+          {"label": "Sites pour entreprises"},
+          {"label": "Applications web"},
+          {"label": "Intégration de l'IA"},
+          {"label": "Maintenance et reprise de projets"}
+        ]
+      }
+    },
     "rights": "© 2026 Iana Averianova. Tous droits réservés."
+  },
+  "legal": {
+    "title": "Mentions légales",
+    "sections": {
+      "editor": {
+        "title": "Éditeur du site",
+        "name": "Iana Averianova - Entrepreneur individuel (EI)",
+        "tradeName": "Nom commercial: Iana Dev",
+        "siret": "SIRET : 94326142000013",
+        "address": "Adresse : 46 RUE DE FUNAS, 38300 BOURGOIN JALLIEU",
+        "email": "E-mail : contact@ianadev.com",
+        "vat": "TVA non applicable, art. 293 B du CGI"
+      },
+      "publisher": {
+        "title": "Directrice de la publication",
+        "name": "Iana Averianova"
+      },
+      "hosting": {
+        "title": "Hébergement",
+        "name": "Netlify, Inc.",
+        "address": "101 2nd St, Suite 575, San Francisco, CA 94105, États-Unis",
+        "website": "netlify.com"
+      },
+      "ip": {
+        "title": "Propriété intellectuelle",
+        "text": "L'ensemble des contenus de ce site (textes, visuels, logo, code) est la propriété d'Iana Averianova, sauf mention contraire. Toute reproduction sans autorisation préalable est interdite."
+      },
+      "data": {
+        "title": "Données personnelles",
+        "text": "Les informations envoyées via le formulaire de contact sont utilisées uniquement pour répondre à votre demande.",
+        "link": "Politique de confidentialité"
+      }
+    }
   }
 }
