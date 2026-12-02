@@ -118,6 +118,6 @@ a {
   }
   .section {
     text-align: center;
-    min-height: none;
+    min-height: auto;
   }
 }

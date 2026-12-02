@@ -16,7 +16,8 @@ export async function generateMetadata({ params } : { params: Promise <{locale :
   const t = await getTranslations({locale, namespace : 'meta'});
   return {
     title: t('title'),
-    description: t('description')
+    description: t('description'),
+    metadataBase: new URL('https://ianadev.com')
   }
 }
 
